@@ -102,7 +102,7 @@ fancycompleter==0.11.1
 feedparser==6.0.14
 feedparser-sgmllib==2.1.0
 file-read-backwards==3.2.0
-filelock==4.5.3
+filelock==4.6.1
 five-customerize==4.1
 five-intid==3.1.0
 five-localsitemanager==5.1
@@ -216,7 +216,7 @@ pip==26.3.1
 pip-api==0.0.35
 pip-audit==2.10.1
 pip-requirements-parser==32.0.1
-platformdirs==4.14.10
+platformdirs==4.15.1
 plone==6.2.3
 plone-alterego==3.0.0
 plone-api==3.0.5
@@ -379,7 +379,7 @@ pycparser==3.12
 pycryptodomex==3.24.2
 pydantic==2.14.4
 pydantic-core==2.50.5
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 pydyf==0.13.0
 pygithub==2.11.0
 pygments==2.21.0
@@ -406,7 +406,7 @@ python-ldap==3.4.8
 python-levenshtein==0.27.5
 python-memcached==1.62
 pytz==2026.6
-pyyaml==6.0.4
+pyyaml==6.0.5
 rapidfuzz==3.14.7
 readme-renderer==46.0
 record==4.2
@@ -492,7 +492,7 @@ tzdata==2026.6
 ua-parser==1.0.2
 ua-parser-builtins==202610
 unidecode==1.4.0
-urllib3==2.8.0
+urllib3==2.8.1
 urllib3-secure-extra==0.1.0
 user-agents==2.2.0
 uv==0.13.15
